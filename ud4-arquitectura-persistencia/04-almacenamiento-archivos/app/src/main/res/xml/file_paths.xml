@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Apartado 4.6. Directorios que FileProvider puede compartir (los de los apuntes).
+    Solo se puede compartir lo que esté DENTRO de estas carpetas: si intentas compartir
+    filesDir/notas.txt (fuera de exportaciones/), getUriForFile lanza IllegalArgumentException.
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Archivos en filesDir/exportaciones/ → content://…fileprovider/mis_archivos/… -->
+    <files-path name="mis_archivos" path="exportaciones/" />
+
+    <!-- Archivos en cacheDir/imagenes/ -->
+    <cache-path name="mi_cache" path="imagenes/" />
+
+    <!-- Archivos en getExternalFilesDir(null)/documentos/ -->
+    <external-files-path name="mis_externos" path="documentos/" />
+</paths>
